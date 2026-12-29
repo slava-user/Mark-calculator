@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор оценок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="card">
+        <h1>Калькулятор оценок</h1>
+
+        <label>
+            Текущий средний балл
+            <input type="number" id="avg" step="0.01" min="0" max="5" inputmode="decimal" placeholder="напр. 4.2">
+        </label>
+
+        <label>
+            Количество оценок
+            <input type="number" id="count" step="1" min="0" inputmode="numeric" placeholder="напр. 15">
+        </label>
+
+        <label>
+            Желаемый балл
+            <input type="number" id="target" step="0.01" min="0" max="5" inputmode="decimal" placeholder="напр. 4.8">
+        </label>
+
+        <button id="calc">Рассчитать</button>
+
+        <section id="result" hidden>
+            <p id="verdict"></p>
+            <p id="detail" class="detail"></p>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
